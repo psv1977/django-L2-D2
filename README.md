@@ -1,0 +1,2 @@
+# django-L2-D2
+PROYECTO EDUCATIVO
